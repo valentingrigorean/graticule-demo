@@ -1,0 +1,15 @@
+{
+  "package": "0.1.0-9fc65e09705f",
+  "key": "6c53fa533c838ebec1d9f5b3df8806873edde479fe72a148895d59fcd74ca979",
+  "files": {
+    "draco_worker.dart.js": "e169d5bdefa93bb82657c35cb32a75c55885a38cdebf8fcadc718ce2380480bb",
+    "vector_tile_worker.dart.js": "ab5d79e2b50909c9d787b7209fb63c9ba70215657b60268d2dc1a66bcdfa5f56",
+    "viewshed_worker.dart.js": "65c822b880f8c2c8a4e24c6663a89bdf10296c1d3563849e9ebb46b2e3141622",
+    "kernels/graticule_kernels.wasm": "46bf703d5ee4200b969b7c32d74f39c884ec18fd3f47bd6e3a6dc2aa451cf656",
+    "kernels/graticule_jpeg.wasm": "05b25c91d885f8121c642678bc9cd40524fab5787751455eec9393217ab0c782",
+    "native/graticule_native.js": "fbd3755ec53af334af681ab6a03d84c3b7b7842381a3043ca0f1040d5e0725ee",
+    "native/graticule_native_bg.wasm": "8f7915d86b532cc269dea7fb4bbbda77c75a687a4a7e1d1a31f29c37ae7fbad8",
+    "native/graticule_scene_core.wasm": "95ed5ba28a47f58d019fe1fec7fcce309ae2188ebb861673aeb1267f89eca715",
+    "NOTICES": "3a34c48bda5f82cc98adb7c9f44420a3ffe881232045883eb44b8478555b8770"
+  }
+}
